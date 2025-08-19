@@ -1,0 +1,28 @@
+.header{
+    text-align: center;
+    background-color: aqua;
+}
+
+.form{
+    padding: 16px;
+}
+
+.input{
+    padding: 7px;
+    border: none;
+    border-radius: 8px;
+}
+
+.btn{
+    padding: 6px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus{
+    background-color:antiquewhite;
+}

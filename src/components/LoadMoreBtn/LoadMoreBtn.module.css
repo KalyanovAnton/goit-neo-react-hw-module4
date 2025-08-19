@@ -1,0 +1,13 @@
+.moreBtn{
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+    border: none;
+    padding: 8px;
+    background-color: aqua;
+    cursor: pointer;
+}
+
+.moreBtn:hover{
+   background-color: rgb(115, 162, 162);
+}
